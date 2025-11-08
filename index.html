@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            width: 100%;
+            font-family: Georgia, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            margin: 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: #F8F8F8;
+            color: black;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100%;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .hero img {
+            width: 150px;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .hero .cta-button {
+            background: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            font-size: 1.2rem;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .hero .cta-button:hover {
+            background: #1a252f;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 20px;
+            background: #ffffff;
+            width: 100%;
+            box-sizing: border-box;
+            flex-wrap: wrap;
+        }
+
+        .feature {
+            text-align: center;
+            width: 30%;
+            min-width: 250px;
+            box-sizing: border-box;
+        }
+
+        .feature img {
+            width: 80px;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        main {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+            width: 100%;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Java Programming</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="core.html">Core Java</a></li>
+                <li><a href="intermediate.html">Intermediate Java</a></li>
+                <li><a href="advance.html">Advance Java</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <img src="https://cdn-icons-png.flaticon.com/128/226/226777.png" alt="Java Logo">
+            <h2>Welcome to the World of Java Programming</h2>
+            <p>Learn the power of Object-Oriented Programming with Java -Simple, Secure, and Robust.</p>
+            <a href="core.html">
+            <button class="cta-button">Get Started</button></a>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="feature">
+                <img src="https://cdn-icons-png.flaticon.com/128/1055/1055687.png" alt="OOPs Concept">
+                <h3>Object-Oriented</h3>
+                <p>Java is based on OOP's principles like Inheritance, Polymorphism, and Encapsulation.</p>
+            </div>
+            <div class="feature">
+                <img src="https://cdn-icons-png.flaticon.com/128/2541/2541988.png" alt="Platform Independent">
+                <h3>Platform Independent</h3>
+                <p>Write Once, Run Anywhere - Java runs on any OS with the JVM.</p>
+            </div>
+            <div class="feature">
+                <img src="https://cdn-icons-png.flaticon.com/128/4248/4248446.png" alt="High Performance">
+                <h3>High Performance</h3>
+                <p>Java uses Just-In-Time compilation for efficient and fast execution.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Vaishali Bansal | BCA 5 Sem. | Roll No: 4067/23</p>
+    </footer>
+</body>
+</html>
